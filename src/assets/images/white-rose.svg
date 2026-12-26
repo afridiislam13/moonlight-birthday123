@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 700">
+
+  <defs>
+
+    <radialGradient id="petal" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ececec"/>
+    </radialGradient>
+
+    <linearGradient id="stem" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#4d9b59"/>
+      <stop offset="100%" stop-color="#2f5f36"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+  </defs>
+
+  <!-- Stem -->
+  <path
+    d="M150 650 C150 520 145 420 150 260"
+    stroke="url(#stem)"
+    stroke-width="8"
+    fill="none"
+  />
+
+  <!-- Leaves -->
+  <path
+    d="M150 420
+       C120 390 90 395 85 430
+       C110 440 135 440 150 420Z"
+    fill="#4f8f59"
+  />
+
+  <path
+    d="M150 340
+       C180 310 215 315 220 350
+       C195 360 170 360 150 340Z"
+    fill="#5ba565"
+  />
+
+  <!-- Outer petals -->
+  <ellipse
+    cx="150"
+    cy="190"
+    rx="42"
+    ry="60"
+    fill="url(#petal)"
+    filter="url(#glow)"
+    transform="rotate(-35 150 190)"
+  />
+
+  <ellipse
+    cx="150"
+    cy="190"
+    rx="42"
+    ry="60"
+    fill="url(#petal)"
+    filter="url(#glow)"
+    transform="rotate(35 150 190)"
+  />
+
+  <ellipse
+    cx="118"
+    cy="205"
+    rx="32"
+    ry="50"
+    fill="url(#petal)"
+  />
+
+  <ellipse
+    cx="182"
+    cy="205"
+    rx="32"
+    ry="50"
+    fill="url(#petal)"
+  />
+
+  <!-- Center petals -->
+
+  <ellipse
+    cx="150"
+    cy="180"
+    rx="30"
+    ry="45"
+    fill="#ffffff"
+  />
+
+  <ellipse
+    cx="150"
+    cy="170"
+    rx="20"
+    ry="30"
+    fill="#fafafa"
+  />
+
+  <!-- Bud -->
+  <circle
+    cx="150"
+    cy="175"
+    r="8"
+    fill="#f5f5f5"
+  />
+
+</svg>

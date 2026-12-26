@@ -1,0 +1,58 @@
+.fun2{
+
+    width:100%;
+    height:100vh;
+
+    background:#050816;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:40px 20px;
+
+    overflow:hidden;
+
+}
+
+.fun2-card{
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+
+    width:100%;
+    max-width:500px;
+
+}
+
+.fun2-image{
+
+    width:450px;
+
+    max-width:92vw;
+
+    max-height:78vh;
+
+    object-fit:contain;
+
+    border-radius:20px;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.45);
+
+}
+
+.fun2-caption{
+
+    margin-top:24px;
+
+    color:white;
+
+    font-size:24px;
+
+    text-align:center;
+
+    line-height:1.6;
+
+}

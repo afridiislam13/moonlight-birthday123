@@ -1,0 +1,98 @@
+.memories{
+
+    width:100%;
+    height:100vh;
+
+    background:#050816;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:40px 20px;
+
+    overflow:hidden;
+
+}
+
+.memory-card{
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+
+    width:100%;
+    max-width:500px;
+
+    animation:fadeScene 5s linear forwards;
+
+}
+
+.memory-image{
+
+    width:340px;
+    max-width:90vw;
+    max-height:65vh;
+
+    object-fit:cover;
+
+    border-radius:22px;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.45);
+
+    animation:zoom 5s linear forwards;
+
+}
+
+.memory-caption{
+
+    margin-top:24px;
+
+    color:white;
+
+    font-size:24px;
+
+    line-height:1.6;
+
+    text-align:center;
+
+    font-family:"Cormorant Garamond",serif;
+
+    max-width:90%;
+
+    padding:0 10px;
+
+}
+
+@keyframes zoom{
+
+    from{
+        transform:scale(1);
+    }
+
+    to{
+        transform:scale(1.05);
+    }
+
+}
+
+@keyframes fadeScene{
+
+    0%{
+        opacity:0;
+    }
+
+    10%{
+        opacity:1;
+    }
+
+    90%{
+        opacity:1;
+    }
+
+    100%{
+        opacity:0;
+    }
+
+}

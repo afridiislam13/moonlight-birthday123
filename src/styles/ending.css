@@ -1,0 +1,151 @@
+.ending{
+    position:relative;
+    width:100%;
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow:hidden;
+
+    padding:70px 20px 40px;
+
+    background:linear-gradient(to bottom,#02040d,#060814,#000);
+}
+
+.ending-content{
+    position:relative;
+    z-index:10;
+
+    width:100%;
+    max-width:850px;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    color:white;
+
+    padding:0 20px;
+}
+
+.ending h1{
+    font-size:40px;
+    color:#ffd86b;
+
+    margin:0 0 18px;
+
+    line-height:1.15;
+
+    text-shadow:0 0 20px rgba(255,216,107,.4);
+}
+
+.ending p{
+    font-size:24px;
+
+    line-height:1.45;
+
+    margin:12px 0;
+
+    max-width:720px;
+
+    color:#f2f2f2;
+}
+
+.ending-line{
+    width:220px;
+    height:1px;
+
+    background:rgba(255,255,255,.25);
+
+    margin:28px 0;
+}
+
+.ending h2{
+    font-size:20px;
+
+    color:white;
+
+    line-height:1.7;
+
+    font-weight:400;
+
+    margin-bottom:20px;
+
+    max-width:700px;
+}
+
+.ending span{
+    margin-top:10px;
+
+    font-size:22px;
+
+    color:#cfcfcf;
+
+    font-style:italic;
+}
+
+.ending-moon{
+    position:absolute;
+
+    top:35px;
+    left:45px;
+
+    width:150px;
+    height:auto;
+
+    z-index:2;
+
+    animation:floatMoon 6s ease-in-out infinite;
+
+    filter:drop-shadow(0 0 25px rgba(255,255,220,.55));
+}
+
+@keyframes floatMoon{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-10px);
+    }
+}
+
+/* ---------------- Mobile ---------------- */
+
+@media (max-width:768px){
+
+    .ending{
+        padding:90px 20px 45px;
+    }
+
+    .ending-content{
+        padding:0 10px;
+    }
+
+    .ending h1{
+        font-size:32px;
+    }
+
+    .ending p{
+        font-size:20px;
+        line-height:1.5;
+    }
+
+    .ending h2{
+        font-size:18px;
+    }
+
+    .ending span{
+        font-size:18px;
+    }
+
+    .ending-moon{
+        width:95px;
+        left:20px;
+        top:20px;
+    }
+}
